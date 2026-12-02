@@ -5,4 +5,6 @@
   <Project Path="Homework3_4/Homework3_4.csproj" />
   <Project Path="Homework3_5/Homework3_5.csproj" />
   <Project Path="Homework3_6/Homework3_6.csproj" />
+  <Project Path="Homework3_7/Homework3_7.csproj" Id="ee366fca-a4b3-48a4-a3b0-7e35f5c90d4f" />
+  <Project Path="Homework3_8/Homework3_8.csproj" Id="c5b46c4b-d9e8-432e-a1eb-8c3c521ba010" />
 </Solution>

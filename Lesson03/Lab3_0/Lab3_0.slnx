@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="Lab3_0/Lab3_0.csproj" />
   <Project Path="Lab3_1/Lab3_1.csproj" />
+  <Project Path="Lab3_10/Lab3_10.csproj" Id="863f25ea-c964-4f30-b1c0-660e1058abad" />
   <Project Path="Lab3_2/Lab3_2.csproj" />
   <Project Path="Lab3_3/Lab3_3.csproj" />
   <Project Path="Lab3_4/Lab3_4.csproj" />
