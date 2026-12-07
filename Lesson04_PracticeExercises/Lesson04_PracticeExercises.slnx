@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../Bai4_2/Bai4_2.csproj" />
+  <Project Path="../Bai4_3/Bai4_3.csproj" />
+  <Project Path="../Bai4_4/Bai4_4.csproj" />
+  <Project Path="../Bai4_5/Bai4_5.csproj" Id="2f86eda1-cf6f-42d3-9645-9aa38a3b8505" />
+  <Project Path="Bai4_1.csproj" />
+</Solution>
